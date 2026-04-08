@@ -1,0 +1,27 @@
+"""Constants used throughout the FedHealth API."""
+
+# API Metadata
+API_TITLE = "FedHealth Enterprise API"
+API_VERSION = "2.0.0"
+API_DESCRIPTION = "Backend Gateway for IoT Edge Nodes and Federated Learning Orchestration."
+
+# Simulation Parameters
+BASE_HEART_RATE = 75
+BASE_SPO2 = 98
+BASE_TEMPERATURE = 36.6
+HEART_RATE_AMPLITUDE = 5
+HEART_RATE_ANOMALY_PROBABILITY = 0.05
+HEART_RATE_ANOMALY_SPIKE = (20, 30)
+
+# Physiological Constraints
+HEART_RATE_MIN = 40
+HEART_RATE_MAX = 200
+SPO2_MIN = 80
+SPO2_MAX = 100
+TEMPERATURE_MIN = 35.0
+TEMPERATURE_MAX = 40.0
+
+# FL Model Configuration
+FL_GLOBAL_ROUND_INITIAL = 42
+FL_TOTAL_PARAMETERS = 1450200
+FL_INITIAL_ACCURACY = "94.2%"
